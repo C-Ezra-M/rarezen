@@ -218,7 +218,7 @@ jobs:
       - name: Reorganize artifacts into dist/
         run: |
           for type in TTF WOFF2; do
-            if [ type -eq WOFF2 ]; then
+            if [[ $type == WOFF2 ]]; then
               ext=woff
             else
               ext=${type,,}

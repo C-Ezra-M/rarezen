@@ -219,7 +219,7 @@ jobs:
         run: |
           for type in {TTF,WOFF2}; do
             ext=${type,,}
-            for artifact_dir in dist/*-.$ext; do
+            for artifact_dir in dist/*-$ext; do
               family=$(basename "$artifact_dir" -$ext)
               mkdir -p dist/$family/$type
               mv "$artifact_dir"/* dist/$family/$type/

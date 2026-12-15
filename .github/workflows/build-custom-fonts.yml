@@ -217,7 +217,7 @@ jobs:
           merge-multiple: false
       - name: Reorganize artifacts into dist/
         run: |
-          for type in {TTF,WOFF2}
+          for type in {TTF,WOFF2}; do
             ext=${type,,}
             for artifact_dir in dist/*-.$ext; do
               family=$(basename "$artifact_dir" -$ext)
